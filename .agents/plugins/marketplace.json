@@ -1,0 +1,12 @@
+{
+  "name": "xcmo",
+  "interface": { "displayName": "xcmo" },
+  "plugins": [
+    {
+      "name": "xcmo",
+      "source": { "source": "local", "path": "./plugins/xcmo" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

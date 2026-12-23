@@ -1,0 +1,19 @@
+# A tag makes a release, with that version's lines of CHANGELOG.md.
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          awk -v v="$v" '$1 == "##" { on = ($2 == v); next } on' CHANGELOG.md > notes.md
+          printf '\nNew here: see the [README](https://github.com/xcmo-ai/xcmo#install). Already have it: run `xcmo update`.\n' >> notes.md
+          gh release create "$GITHUB_REF_NAME" --title "xcmo $v" --notes-file notes.md

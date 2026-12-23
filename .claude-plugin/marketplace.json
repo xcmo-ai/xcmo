@@ -1,0 +1,12 @@
+{
+  "name": "xcmo",
+  "description": "xcmo, an AI marketing employee for founders and small teams.",
+  "owner": { "name": "xcmo", "email": "team@xcmo.ai", "url": "https://xcmo.ai" },
+  "plugins": [
+    {
+      "name": "xcmo",
+      "source": "./plugins/xcmo",
+      "category": "marketing"
+    }
+  ]
+}

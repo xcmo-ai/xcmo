@@ -1,0 +1,25 @@
+{
+  "name": "xcmo",
+  "version": "0.4.1",
+  "description": "An AI marketing employee. It plans where your paying customers could come from, you approve the plan once, and it does the work: AI search and SEO, cold email, social media and short video.",
+  "author": { "name": "xcmo", "email": "team@xcmo.ai", "url": "https://xcmo.ai" },
+  "homepage": "https://xcmo.ai",
+  "repository": "https://github.com/xcmo-ai/xcmo",
+  "license": "MIT",
+  "keywords": ["marketing", "seo", "geo", "cold-email", "social-media", "growth", "ai-cmo"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "xcmo",
+    "shortDescription": "An AI marketing employee",
+    "longDescription": "xcmo plans where your paying customers could come from, you approve the plan once, and it does the work: AI search and SEO, cold email, social media and short video. It runs on your Mac, inside the AI tool you already use.",
+    "developerName": "xcmo",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://xcmo.ai",
+    "privacyPolicyURL": "https://xcmo.ai/privacy",
+    "termsOfServiceURL": "https://xcmo.ai/terms",
+    "defaultPrompt": ["Get me customers with xcmo"],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
