@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.3 (2026-12-24)
+
+- The AI asks you before deleting someone’s data; reminders on Feishu, Slack and email now quote what you said
+- 删别人的资料前，AI 会先问你；提醒里抄上你说的那句话，回别的工具的不再误报
+
 ## 0.4.2 (2026-12-24)
 
 - Requests to use the web page now say exactly what is stored; switching accounts signs the old one out
