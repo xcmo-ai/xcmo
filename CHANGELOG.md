@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 (2026-12-25)
+
+- Tells you when it has stopped and needs you; reply to its questions right in chat; Approvals is now To do
+- 停下来等你的时候会通知你；它问的话，在聊天里直接回就算答；「审批」改叫「待处理」
+
 ## 0.4.3 (2026-12-24)
 
 - The AI asks you before deleting someone’s data; reminders on Feishu, Slack and email now quote what you said
