@@ -2,7 +2,7 @@
 
 **产品做好了，没人来。**
 
-[xcmo](https://xcmo.ai/zh) 是一位 AI 营销负责人，给创业者和小团队用。它跑在你的 Mac 上，在 Claude Code 或 Codex 里工作：先想清楚付费客户能从哪来，再自己动手做，包括 [AI 搜索](https://xcmo.ai/zh/geo)、[SEO](https://xcmo.ai/zh/seo)、[冷邮件](https://xcmo.ai/zh/cold-email)、[社媒和短视频](https://xcmo.ai/zh/social)。
+[xcmo](https://xcmo.ai/zh) 是一位 AI 营销负责人，给创业者和小团队用。它跑在你自己的电脑上，Mac 和 Windows 11 都行，在 Claude Code 或 Codex 里工作：先想清楚付费客户能从哪来，再自己动手做，包括 [AI 搜索](https://xcmo.ai/zh/geo)、[SEO](https://xcmo.ai/zh/seo)、[冷邮件](https://xcmo.ai/zh/cold-email)、[社媒和短视频](https://xcmo.ai/zh/social)。
 
 这个仓库是它的插件，在你的 AI 工具里就能把 xcmo 装好。
 
@@ -28,9 +28,13 @@ codex plugin add xcmo@xcmo
 
 > 用 xcmo 给我找客户
 
-不装插件也行，把这句贴给你的 AI 工具：
+不装插件也行，把这句贴给你的 AI 工具。Mac 上贴：
 
 > 安装 xcmo：运行 `curl -fsSL https://xcmo.ai/install.sh | sh`，按其输出操作，然后在当前文件夹运行 xcmo init。
+
+Windows 11 上贴：
+
+> 安装 xcmo：运行 `powershell -NoProfile -ExecutionPolicy Bypass -c "irm https://xcmo.ai/install.ps1 | iex"`，按其输出操作，然后在当前文件夹运行 xcmo init。
 
 ## 装好以后
 
@@ -44,7 +48,7 @@ codex plugin add xcmo@xcmo
 ## 需要准备什么
 
 - 一个已经能在线购买，或者能预约通话的产品。
-- 一台 Apple 芯片的 Mac，macOS 14.4 或更高。Windows 版暂未推出。
+- 一台 Apple 芯片的 Mac（macOS 14.4 或更高），或一台 Windows 11 电脑。
 - Claude Code 或 Codex，用你自己的订阅。
 
 注册、出计划、批准都免费，要开始往外发的时候才订阅，价格见[价格页](https://xcmo.ai/zh/pricing)。

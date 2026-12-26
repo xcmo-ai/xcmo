@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 (2026-12-26)
+
+- Now runs on Windows 11 too, posting included; the daily report names every number
+- Windows 11 也能用了，发帖也行；日报里的每个数都有名字了
+
 ## 0.5.0 (2026-12-25)
 
 - Tells you when it has stopped and needs you; reply to its questions right in chat; Approvals is now To do

@@ -2,7 +2,7 @@
 
 **You built it. Nobody came.**
 
-[xcmo](https://xcmo.ai) is an AI CMO: an AI marketing employee for founders and small teams. It runs on your Mac inside Claude Code or Codex. It works out where your paying customers could come from, then does the work: [AI search](https://xcmo.ai/geo), [SEO](https://xcmo.ai/seo), [cold email](https://xcmo.ai/cold-email), [social media and short video](https://xcmo.ai/social).
+[xcmo](https://xcmo.ai) is an AI CMO: an AI marketing employee for founders and small teams. It runs on your own computer, Mac or Windows 11, inside Claude Code or Codex. It works out where your paying customers could come from, then does the work: [AI search](https://xcmo.ai/geo), [SEO](https://xcmo.ai/seo), [cold email](https://xcmo.ai/cold-email), [social media and short video](https://xcmo.ai/social).
 
 This repository is the plugin that sets it up from inside your AI tool.
 
@@ -28,9 +28,13 @@ Open a new chat in your product's folder and say:
 
 > Get me customers with xcmo
 
-You can also skip the plugin and paste this into your AI tool:
+You can also skip the plugin and paste this into your AI tool, on a Mac:
 
 > Install xcmo: run `curl -fsSL https://xcmo.ai/install.sh | sh`, do what it prints, then run xcmo init in this folder.
+
+Or on Windows 11:
+
+> Install xcmo: run `powershell -NoProfile -ExecutionPolicy Bypass -c "irm https://xcmo.ai/install.ps1 | iex"`, do what it prints, then run xcmo init in this folder.
 
 ## What happens next
 
@@ -44,7 +48,7 @@ More on [how xcmo works](https://xcmo.ai/how-it-works), and on [whether it is sa
 ## What you need
 
 - A product people can already buy online or book a call for.
-- A Mac with Apple silicon and macOS 14.4 or later. The Windows version is not out yet.
+- A Mac with Apple silicon and macOS 14.4 or later, or a PC with Windows 11.
 - Claude Code or Codex, on your own subscription.
 
 Signing up, the plan and approving it are free. A subscription starts when it is time to send: see [pricing](https://xcmo.ai/pricing).
