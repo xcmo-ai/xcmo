@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0 (2026-12-27)
+
+- Skips channels it can't really post to; a crash reports itself, without your content
+- 发不出去的渠道不再写进计划；程序出错会自动告诉我们，不带你的内容
+
 ## 0.6.0 (2026-12-26)
 
 - Now runs on Windows 11 too, posting included; the daily report names every number

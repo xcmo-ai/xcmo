@@ -30,11 +30,11 @@ Open a new chat in your product's folder and say:
 
 You can also skip the plugin and paste this into your AI tool, on a Mac:
 
-> Install xcmo: run `curl -fsSL https://xcmo.ai/install.sh | sh`, do what it prints, then run xcmo init in this folder.
+> Install xcmo: run `curl -fsSL https://xcmo.ai/install.sh | sh` on this computer, do what it prints, then run xcmo init in this project’s folder, a new one if there is none. If you can’t run commands here, tell me to switch to Code in Claude or Codex in ChatGPT.
 
 Or on Windows 11:
 
-> Install xcmo: run `powershell -NoProfile -ExecutionPolicy Bypass -c "irm https://xcmo.ai/install.ps1 | iex"`, do what it prints, then run xcmo init in this folder.
+> Install xcmo: run `powershell -NoProfile -ExecutionPolicy Bypass -c "irm https://xcmo.ai/install.ps1 | iex"` on this computer, do what it prints, then run xcmo init in this project’s folder, a new one if there is none. If you can’t run commands here, tell me to switch to Code in Claude or Codex in ChatGPT.
 
 ## What happens next
 

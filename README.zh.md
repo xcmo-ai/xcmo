@@ -30,11 +30,11 @@ codex plugin add xcmo@xcmo
 
 不装插件也行，把这句贴给你的 AI 工具。Mac 上贴：
 
-> 安装 xcmo：运行 `curl -fsSL https://xcmo.ai/install.sh | sh`，按其输出操作，然后在当前文件夹运行 xcmo init。
+> 安装 xcmo：在这台电脑上运行 `curl -fsSL https://xcmo.ai/install.sh | sh`，按其输出操作，然后在项目文件夹（没有就新建一个）中运行 xcmo init。如果这里运行不了命令，请提示改用 Claude 的 Code 或 ChatGPT 的 Codex。
 
 Windows 11 上贴：
 
-> 安装 xcmo：运行 `powershell -NoProfile -ExecutionPolicy Bypass -c "irm https://xcmo.ai/install.ps1 | iex"`，按其输出操作，然后在当前文件夹运行 xcmo init。
+> 安装 xcmo：在这台电脑上运行 `powershell -NoProfile -ExecutionPolicy Bypass -c "irm https://xcmo.ai/install.ps1 | iex"`，按其输出操作，然后在项目文件夹（没有就新建一个）中运行 xcmo init。如果这里运行不了命令，请提示改用 Claude 的 Code 或 ChatGPT 的 Codex。
 
 ## 装好以后
 
