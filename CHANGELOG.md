@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1 (2026-12-27)
+
+- Windows: the first video or image after opening the browser is now picked every time
+- Windows：刚打开浏览器后头一次选视频、图片，不会再选不上
+
 ## 0.7.0 (2026-12-27)
 
 - Skips channels it can't really post to; a crash reports itself, without your content
