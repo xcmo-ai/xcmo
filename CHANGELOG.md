@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.1 (2026-12-28)
+
+- The payment page shows your plan as soon as you approve it. Post ideas start with what you shipped lately
+- 批了计划，付款页马上看得到；发帖材料先查最近上线了什么
+
 ## 0.8.0 (2026-12-27)
 
 - Reads your site first, then asks three questions at most. A bar at the top of the screen shows when xcmo is using the computer
