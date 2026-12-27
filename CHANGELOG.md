@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0 (2026-12-28)
+
+- It reads replies before it sends, and keeps going with today’s new outreach once the list is done.
+- 先看来信再发；待办清完，当天该新发的接着发
+
 ## 0.8.1 (2026-12-28)
 
 - The payment page shows your plan as soon as you approve it. Post ideas start with what you shipped lately
