@@ -1,6 +1,6 @@
 ---
 name: marketing
-description: Get paying customers for a product the user already sells. Sets up and runs xcmo, an AI marketing employee that plans the channels (AI search and SEO, cold email, social media and short video), has the user approve the plan once, then does the work. Use when the user wants marketing, traffic, sign-ups or customers for their own product, or mentions xcmo. Not for writing a single piece of copy.
+description: Get paying customers for the user's product, or people who want it if it is not on sale yet. Sets up and runs xcmo, an AI marketing employee that plans the channels (AI search and SEO, cold email, social media and short video), has the user approve the plan once, then does the work. Use when the user wants marketing, traffic, sign-ups or customers for their own product, or mentions xcmo. Not for writing a single piece of copy.
 ---
 
 # Marketing with xcmo
@@ -29,7 +29,7 @@ Signing in, paying and agreeing to anything are the user's to do. Give them the 
 Work in the folder of the product. If you are in the home folder, or cannot tell which product this is, ask.
 
 - There is an `xcmo` folder in it: run `xcmo todo` and do what it says.
-- There is none: run `xcmo init` and do what it prints. It has you read their website, ask about a dozen questions and write the plan.
+- There is none: run `xcmo init` and do what it prints. It has you read their website first, tell them one thing you found, ask three questions at most, and write the plan.
 
 ## 4. After that
 

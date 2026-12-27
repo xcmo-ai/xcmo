@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0 (2026-12-27)
+
+- Reads your site first, then asks three questions at most. A bar at the top of the screen shows when xcmo is using the computer
+- 先读网站，最多问三个问题；xcmo 用电脑时，屏幕顶部有提示
+
 ## 0.7.1 (2026-12-27)
 
 - Windows: the first video or image after opening the browser is now picked every time

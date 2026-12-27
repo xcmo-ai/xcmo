@@ -38,7 +38,7 @@ Or on Windows 11:
 
 ## What happens next
 
-1. It reads your website and asks about a dozen questions, with its best guesses filled in.
+1. It reads your website and tells you something true it found there. With your OK it also looks at your numbers. Then it asks you three questions at most.
 2. It writes a marketing plan, with a sample for each channel. You approve it once, on the web or in your own words in chat.
 3. It works from that plan on its own and adjusts to the results. It asks you before it replies to people who write to you, and before it spends money.
 4. You get a short report every day and every week.
@@ -47,7 +47,7 @@ More on [how xcmo works](https://xcmo.ai/how-it-works), and on [whether it is sa
 
 ## What you need
 
-- A product people can already buy online or book a call for.
+- A product people can buy online or book a call for. Not on sale yet? It starts by finding out who wants it.
 - A Mac with Apple silicon and macOS 14.4 or later, or a PC with Windows 11.
 - Claude Code or Codex, on your own subscription.
 
