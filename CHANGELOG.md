@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.0 (2026-12-29)
+
+- A small window now walks you through the Mac permissions. Each month it checks for you which products AI recommends.
+- Mac 上开权限，有小窗领着点；每月替你问一遍 AI 推荐谁
+
 ## 0.9.0 (2026-12-28)
 
 - It reads replies before it sends, and keeps going with today’s new outreach once the list is done.
