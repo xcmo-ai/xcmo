@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.2 (2026-12-30)
+
+- Watching a Mac from another computer: take the mouse back, and it moves right away.
+- 远程看 Mac 时，把鼠标拿回来，马上就能动
+
 ## 0.12.1 (2026-12-30)
 
 - Mac permissions: three listed, one thing to click at a time. Watching the computer from another one, you now see the bar at the top too.
