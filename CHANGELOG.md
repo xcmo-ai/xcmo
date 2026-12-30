@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.1 (2026-12-31)
+
+- New tabs in Safari always open the right page; the background notice now says xcmo.
+- 用 Safari 开新标签，不会再漏开网页；后台运行的系统通知写明是 xcmo，不再写 sh
+
 ## 0.13.0 (2026-12-31)
 
 - Keep this computer awake, so xcmo works overnight too; projects take turns at the mouse.
