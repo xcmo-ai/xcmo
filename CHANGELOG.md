@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.0 (2026-12-31)
+
+- Keep this computer awake, so xcmo works overnight too; projects take turns at the mouse.
+- 能让电脑别睡，晚上也接着干活；几个项目要用电脑，一个做完再轮下一个
+
 ## 0.12.2 (2026-12-30)
 
 - Watching a Mac from another computer: take the mouse back, and it moves right away.
