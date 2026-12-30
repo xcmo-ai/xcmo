@@ -60,6 +60,8 @@ Windows 11 上贴：
 - [怎么选 AI CMO](https://xcmo.ai/zh/blog/how-to-choose-an-ai-cmo)
 - [独立开发者先做哪条营销渠道？](https://xcmo.ai/zh/blog/which-marketing-channel-first)
 
+做插件的，可以接[用 xcmo 登录](signin/README.zh.md)。
+
 每一版改了什么见[更新记录](CHANGELOG.md)。有问题写信到 team@xcmo.ai。
 
 ## 许可

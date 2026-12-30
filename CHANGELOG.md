@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.1 (2026-12-30)
+
+- Mac permissions: three listed, one thing to click at a time. Watching the computer from another one, you now see the bar at the top too.
+- 开 Mac 权限，三项列全，一次只点一处；远程看电脑，也看得到顶部的提示条
+
 ## 0.10.0 (2026-12-29)
 
 - A small window now walks you through the Mac permissions. Each month it checks for you which products AI recommends.

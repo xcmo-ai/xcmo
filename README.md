@@ -60,6 +60,8 @@ Signing up, the plan and approving it are free. A subscription starts when it is
 - [How to choose an AI CMO](https://xcmo.ai/blog/how-to-choose-an-ai-cmo)
 - [Which marketing channel should a solo developer try first?](https://xcmo.ai/blog/which-marketing-channel-first)
 
+Making a tool of your own? Let people [sign in to it with xcmo](signin/README.md).
+
 What changed in each version is in the [changelog](CHANGELOG.md). Questions: team@xcmo.ai.
 
 ## License
